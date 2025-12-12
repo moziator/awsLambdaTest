@@ -1,0 +1,34 @@
+{
+  "resource": "/{proxy+}",
+  "path": "/hello",
+  "httpMethod": "GET",
+  "headers": {
+    "Host": "1234567890.execute-api.us-east-1.amazonaws.com",
+    "User-Agent": "Custom User Agent String"
+  },
+  "queryStringParameters": {
+    "name": "MauzyTestVSCode",
+    "lang": "en"
+  },
+  "pathParameters": {
+    "proxy": "hello"
+  },
+  "stageVariables": null,
+  "requestContext": {
+    "accountId": "123456789012",
+    "resourceId": "123456",
+    "stage": "prod",
+    "requestId": "abcd1234-5678-90ab-cdef-EXAMPLE",
+    "requestTimeEpoch": 1600000000000,
+    "identity": {
+      "sourceIp": "127.0.0.1",
+      "userAgent": "Custom User Agent String"
+    },
+    "path": "/prod/hello",
+    "resourcePath": "/{proxy+}",
+    "httpMethod": "GET",
+    "apiId": "1234567890"
+  },
+  "body": null,
+  "isBase64Encoded": false
+}
